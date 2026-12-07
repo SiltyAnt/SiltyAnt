@@ -1,5 +1,12 @@
 ## Hi there 👋
+<sub>Pronouns: He/Him/His</sub>
+<br><br>
+Learning HTML, CSS, JS, and more!
 
+I'm currently working on a games website. Want a game to be added? You can recommend some to me!
+Want a game removed? Please just send me a message or make an issue.
+
+Fun Fact: I started to learn how to code in middle school.
 <!--
 **SiltyAnt/SiltyAnt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
